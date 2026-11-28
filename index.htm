@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="A RedePessoal está temporariamente em manutenção. Estamos a preparar o nosso regresso para oferecer uma experiência ainda melhor.">
+  <title>RedePessoal — Voltamos em breve</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <main class="page">
+    <div class="brand" aria-label="RedePessoal">
+      <span class="brand-mark">R</span>
+      <span>RedePessoal</span>
+    </div>
+
+    <div class="status"><span class="status-dot"></span> Manutenção em curso</div>
+
+    <div class="illustration" aria-hidden="true">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 12.5a27.5 27.5 0 1 0 27.5 27.5" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M40 23v18l12 7" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M56 10h14v14M70 10 53 27" stroke="#FF7A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <h1>Estamos a preparar o nosso <span>regresso.</span></h1>
+
+    <p class="message">
+      A <strong>RedePessoal</strong> está temporariamente indisponível. Estamos a realizar alguns trabalhos de manutenção e melhorias para lhe proporcionar uma experiência ainda melhor.
+      <br><br>
+      Estamos a tratar de tudo com atenção e esperamos voltar a estar consigo <strong>muito em breve.</strong>
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="thanks">Obrigado pela sua compreensão e por continuar a fazer parte da nossa comunidade. <span>🧡</span></p>
+
+    <footer>© <span id="year">2026</span> <strong>RedePessoal</strong>. Todos os direitos reservados.</footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
